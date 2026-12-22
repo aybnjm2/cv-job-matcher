@@ -1,0 +1,217 @@
+{
+  "Python": [
+    "Kaggle Learn : Python"
+  ],
+  "SQL": [
+    "SQLBolt",
+    "Kaggle Learn : Intro to SQL"
+  ],
+  "Machine Learning": [
+    "Machine Learning Specialization (Coursera)",
+    "Kaggle Learn : Intro to Machine Learning"
+  ],
+  "Deep Learning": [
+    "Deep Learning Specialization (Coursera)",
+    "Tutoriels officiels PyTorch"
+  ],
+  "NLP": [
+    "Hugging Face : LLM Course"
+  ],
+  "Docker": [
+    "Documentation officielle Docker : Get started"
+  ],
+  "Git": [
+    "Livre Pro Git (gratuit en ligne)"
+  ],
+  "Linux": [
+    "Linux Journey"
+  ],
+  "API REST": [
+    "Tutoriel officiel FastAPI"
+  ],
+  "Power BI": [
+    "Microsoft Learn : Power BI"
+  ],
+  "Excel": [
+    "Microsoft Learn : Excel"
+  ],
+  "Java": [
+    "Dev.java : Learn Java"
+  ],
+  "JavaScript": [
+    "javascript.info"
+  ],
+  "React": [
+    "react.dev : Learn React"
+  ],
+  "HTML/CSS": [
+    "MDN Web Docs : apprendre le développement web"
+  ],
+  "C++": [
+    "learncpp.com"
+  ],
+  "C#": [
+    "Microsoft Learn : C#"
+  ],
+  "PHP": [
+    "Manuel officiel PHP"
+  ],
+  "Node.js": [
+    "Node.js : guide officiel Learn"
+  ],
+  "Angular": [
+    "angular.dev : tutoriels"
+  ],
+  "Vue.js": [
+    "vuejs.org : tutoriel"
+  ],
+  "MongoDB": [
+    "MongoDB University"
+  ],
+  "Data Analysis": [
+    "Kaggle Learn : Pandas"
+  ],
+  "Data Visualization": [
+    "Kaggle Learn : Data Visualization"
+  ],
+  "Statistiques": [
+    "Khan Academy : statistiques et probabilités"
+  ],
+  "Tableau": [
+    "Vidéos de formation Tableau"
+  ],
+  "Big Data": [
+    "Documentation Apache Spark : Quick Start"
+  ],
+  "ETL": [
+    "Documentation Apache Airflow : tutoriel"
+  ],
+  "Computer Vision": [
+    "Kaggle Learn : Computer Vision"
+  ],
+  "LLM": [
+    "Hugging Face : LLM Course",
+    "DeepLearning.AI : cours courts"
+  ],
+  "MLOps": [
+    "Made With ML"
+  ],
+  "Kubernetes": [
+    "kubernetes.io : tutoriels"
+  ],
+  "CI/CD": [
+    "Documentation GitHub Actions"
+  ],
+  "AWS": [
+    "AWS Skill Builder"
+  ],
+  "Azure": [
+    "Microsoft Learn : Azure Fundamentals"
+  ],
+  "Réseaux": [
+    "Cisco Networking Academy"
+  ],
+  "Cybersécurité": [
+    "TryHackMe",
+    "OWASP Top 10"
+  ],
+  "Tests logiciels": [
+    "Documentation pytest : Get Started"
+  ],
+  "Figma": [
+    "Figma Learn"
+  ],
+  "UI/UX": [
+    "Google UX Design Certificate (Coursera)"
+  ],
+  "Flutter": [
+    "docs.flutter.dev : Get started"
+  ],
+  "Android": [
+    "Android Developers : formations"
+  ],
+  "Scrum": [
+    "Le Guide Scrum (officiel)"
+  ],
+  "Django": [
+    "Tutoriel officiel Django"
+  ],
+  "GCP": [
+    "Google Cloud Skills Boost"
+  ],
+  "Power Automate": [
+    "Microsoft Learn : Power Automate"
+  ],
+  "UML": [
+    "Cours UML sur OpenClassrooms"
+  ],
+  "SEO": [
+    "Google : guide de démarrage SEO"
+  ],
+  "Comptabilité": [
+    "Module de comptabilité générale"
+  ],
+  "Fiscalité": [
+    "Module de fiscalité marocaine"
+  ],
+  "Analyse financière": [
+    "Module d'analyse financière"
+  ],
+  "SAP": [
+    "Initiation à un logiciel de gestion (SAP ou Sage)"
+  ],
+  "Marketing digital": [
+    "Google Ateliers Numériques"
+  ],
+  "Réseaux sociaux": [
+    "Meta Blueprint"
+  ],
+  "Communication": [
+    "Module de communication professionnelle"
+  ],
+  "Vente": [
+    "Formation aux techniques de vente"
+  ],
+  "Relation client": [
+    "Formation à la relation client"
+  ],
+  "Recrutement": [
+    "Module de gestion des ressources humaines"
+  ],
+  "Paie": [
+    "Formation à la gestion de la paie"
+  ],
+  "Logistique": [
+    "Module de gestion de la chaîne logistique"
+  ],
+  "AutoCAD": [
+    "Formation AutoCAD"
+  ],
+  "Génie civil": [
+    "Formation en génie civil (diplôme requis)"
+  ],
+  "Électricité industrielle": [
+    "Formation en électrotechnique"
+  ],
+  "Maintenance": [
+    "Module de maintenance industrielle"
+  ],
+  "Qualité": [
+    "Formation à la norme ISO 9001"
+  ],
+  "Anglais": [
+    "Cours d'anglais avec certification"
+  ],
+  "Pédagogie": [
+    "Formation en pédagogie"
+  ],
+  "Hôtellerie": [
+    "Formation aux métiers de l'hôtellerie"
+  ],
+  "Soins infirmiers": [
+    "Diplôme d'infirmier (ISPITS ou école agréée)"
+  ],
+  "Droit des affaires": [
+    "Module de droit des affaires"
+  ]
+}

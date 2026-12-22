@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analyseur intelligent de CV et d’offres d’emploi : votre CV face aux offres</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Analyseur intelligent de CV et d’offres d’emploi</h1>
+    <p>Voyez quelles offres correspondent à votre CV, et ce qu'il vous reste à apprendre.</p>
+  </header>
+  <main>
+    <form id="formulaire" class="panneau">
+      <label class="depot" id="depot">
+        <input type="file" name="cv" id="cv" accept=".pdf,.docx" required>
+        <strong id="nom-fichier">Déposez votre CV</strong>
+        <span>PDF ou DOCX, 5 Mo maximum</span>
+      </label>
+      <fieldset class="choix">
+        <legend>Vous cherchez</legend>
+        <label><input type="radio" name="type" value="emploi" checked><span>Un emploi</span></label>
+        <label><input type="radio" name="type" value="stage"><span>Un stage</span></label>
+      </fieldset>
+      <label>Domaine
+        <select name="domaine">
+          <option>Tous</option>
+          {% for d in domaines %}<option>{{ d }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Années d'expérience
+        <input type="number" name="experience" min="0" max="40" placeholder="Détection automatique">
+      </label>
+      <label>Niveau d'études
+        <select name="formation">
+          <option value="">Détection automatique</option>
+          <option value="2">Bac+2</option><option value="3">Bac+3</option><option value="5">Bac+5</option>
+        </select>
+      </label>
+      <button class="principal">Analyser mon CV</button>
+    </form>
+
+    <section>
+      <p id="message" role="status">Déposez votre CV pour voir les offres.</p>
+      <div id="resultats" hidden>
+        <div id="profil"></div>
+        <nav>
+          <button type="button" data-vue="offres" aria-pressed="true">Offres</button>
+          <button type="button" data-vue="stats" aria-pressed="false">Compétences demandées</button>
+          <button type="button" data-vue="tokens" aria-pressed="false">Tokenisation</button>
+        </nav>
+        <div id="offres" class="vue"></div>
+        <div id="stats" class="vue" hidden></div>
+        <div id="tokens" class="vue" hidden></div>
+      </div>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

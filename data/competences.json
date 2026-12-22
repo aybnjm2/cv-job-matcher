@@ -1,0 +1,316 @@
+{
+  "Python": [
+    "python"
+  ],
+  "SQL": [
+    "sql",
+    "mysql",
+    "postgresql"
+  ],
+  "Machine Learning": [
+    "machine learning",
+    "apprentissage automatique",
+    "scikit-learn"
+  ],
+  "Deep Learning": [
+    "deep learning",
+    "apprentissage profond",
+    "pytorch",
+    "tensorflow"
+  ],
+  "NLP": [
+    "nlp",
+    "traitement automatique du langage",
+    "natural language processing",
+    "tal"
+  ],
+  "Docker": [
+    "docker"
+  ],
+  "Git": [
+    "git",
+    "github",
+    "gitlab"
+  ],
+  "Linux": [
+    "linux",
+    "ubuntu"
+  ],
+  "API REST": [
+    "api rest",
+    "rest api",
+    "fastapi",
+    "flask"
+  ],
+  "Power BI": [
+    "power bi",
+    "powerbi"
+  ],
+  "Excel": [
+    "excel"
+  ],
+  "Java": [
+    "java",
+    "spring boot"
+  ],
+  "JavaScript": [
+    "javascript",
+    "typescript"
+  ],
+  "React": [
+    "react",
+    "reactjs",
+    "react.js"
+  ],
+  "HTML/CSS": [
+    "html",
+    "css",
+    "html/css"
+  ],
+  "C++": [
+    "c++"
+  ],
+  "C#": [
+    "c#",
+    ".net",
+    "asp.net"
+  ],
+  "PHP": [
+    "php",
+    "laravel",
+    "symfony"
+  ],
+  "Node.js": [
+    "node.js",
+    "nodejs",
+    "express.js"
+  ],
+  "Angular": [
+    "angular"
+  ],
+  "Vue.js": [
+    "vue.js",
+    "vuejs"
+  ],
+  "MongoDB": [
+    "mongodb"
+  ],
+  "Data Analysis": [
+    "analyse de données",
+    "data analysis",
+    "pandas",
+    "numpy"
+  ],
+  "Data Visualization": [
+    "visualisation de données",
+    "data visualization",
+    "matplotlib",
+    "seaborn"
+  ],
+  "Statistiques": [
+    "statistiques",
+    "statistics",
+    "probabilités"
+  ],
+  "Tableau": [
+    "tableau software",
+    "tableau desktop"
+  ],
+  "Big Data": [
+    "big data",
+    "spark",
+    "pyspark",
+    "hadoop"
+  ],
+  "ETL": [
+    "etl",
+    "airflow",
+    "talend"
+  ],
+  "Computer Vision": [
+    "computer vision",
+    "vision par ordinateur",
+    "opencv"
+  ],
+  "LLM": [
+    "llm",
+    "langchain",
+    "rag",
+    "prompt engineering",
+    "ia générative"
+  ],
+  "MLOps": [
+    "mlops",
+    "mlflow"
+  ],
+  "Kubernetes": [
+    "kubernetes",
+    "k8s"
+  ],
+  "CI/CD": [
+    "ci/cd",
+    "jenkins",
+    "github actions",
+    "gitlab ci"
+  ],
+  "AWS": [
+    "aws",
+    "amazon web services"
+  ],
+  "Azure": [
+    "azure"
+  ],
+  "Réseaux": [
+    "tcp/ip",
+    "cisco",
+    "ccna",
+    "administration réseau"
+  ],
+  "Cybersécurité": [
+    "cybersécurité",
+    "cybersecurity",
+    "sécurité informatique"
+  ],
+  "Tests logiciels": [
+    "tests unitaires",
+    "selenium",
+    "pytest",
+    "junit"
+  ],
+  "Figma": [
+    "figma"
+  ],
+  "UI/UX": [
+    "ui/ux",
+    "ux design",
+    "expérience utilisateur"
+  ],
+  "Flutter": [
+    "flutter",
+    "dart"
+  ],
+  "Android": [
+    "android",
+    "kotlin"
+  ],
+  "Scrum": [
+    "scrum",
+    "agile",
+    "jira"
+  ],
+  "Django": [
+    "django"
+  ],
+  "GCP": [
+    "gcp",
+    "google cloud"
+  ],
+  "Power Automate": [
+    "power automate"
+  ],
+  "UML": [
+    "uml",
+    "merise"
+  ],
+  "SEO": [
+    "seo",
+    "référencement naturel"
+  ],
+  "Comptabilité": [
+    "comptabilité",
+    "comptable"
+  ],
+  "Fiscalité": [
+    "fiscalité",
+    "déclaration tva"
+  ],
+  "Analyse financière": [
+    "analyse financière",
+    "contrôle de gestion"
+  ],
+  "SAP": [
+    "sap",
+    "sage"
+  ],
+  "Marketing digital": [
+    "marketing digital",
+    "marketing numérique"
+  ],
+  "Réseaux sociaux": [
+    "réseaux sociaux",
+    "community management"
+  ],
+  "Communication": [
+    "communication",
+    "relations publiques"
+  ],
+  "Vente": [
+    "vente",
+    "prospection",
+    "techniques de vente"
+  ],
+  "Relation client": [
+    "relation client",
+    "service client",
+    "crm"
+  ],
+  "Recrutement": [
+    "recrutement",
+    "ressources humaines"
+  ],
+  "Paie": [
+    "paie",
+    "bulletin de salaire"
+  ],
+  "Logistique": [
+    "logistique",
+    "supply chain",
+    "gestion des stocks"
+  ],
+  "AutoCAD": [
+    "autocad",
+    "dao"
+  ],
+  "Génie civil": [
+    "génie civil",
+    "btp",
+    "suivi de chantier"
+  ],
+  "Électricité industrielle": [
+    "électricité industrielle",
+    "électrotechnique",
+    "automates programmables"
+  ],
+  "Maintenance": [
+    "maintenance industrielle",
+    "maintenance préventive"
+  ],
+  "Qualité": [
+    "qualité",
+    "iso 9001",
+    "qhse"
+  ],
+  "Anglais": [
+    "anglais",
+    "english"
+  ],
+  "Pédagogie": [
+    "pédagogie",
+    "enseignement"
+  ],
+  "Hôtellerie": [
+    "hôtellerie",
+    "réception hôtelière",
+    "réservations"
+  ],
+  "Soins infirmiers": [
+    "soins infirmiers",
+    "infirmier",
+    "infirmière"
+  ],
+  "Droit des affaires": [
+    "droit des affaires",
+    "droit du travail",
+    "juridique"
+  ]
+}

@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "OFF001",
+    "titre": "Data Scientist junior",
+    "entreprise": "DataNova (fictive)",
+    "ville": "Rabat",
+    "description": "Analyse de données, modèles de prédiction et visualisation des résultats.",
+    "competences_obligatoires": [
+      "Python",
+      "SQL",
+      "Machine Learning"
+    ],
+    "competences_souhaitees": [
+      "Power BI",
+      "Docker"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF002",
+    "titre": "Développeur Backend Python",
+    "entreprise": "WebAtlas (fictive)",
+    "ville": "Casablanca",
+    "description": "Conception d'API REST et gestion de bases de données pour des applications web.",
+    "competences_obligatoires": [
+      "Python",
+      "API REST",
+      "SQL",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Docker",
+      "Linux"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF003",
+    "titre": "Ingénieur NLP",
+    "entreprise": "LinguaTech (fictive)",
+    "ville": "Rabat",
+    "description": "Traitement automatique du langage, classification de textes et modèles Transformers.",
+    "competences_obligatoires": [
+      "Python",
+      "NLP",
+      "Deep Learning"
+    ],
+    "competences_souhaitees": [
+      "Docker",
+      "Git"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF004",
+    "titre": "Analyste de données",
+    "entreprise": "Insight Maroc (fictive)",
+    "ville": "Tanger",
+    "description": "Création de tableaux de bord et analyse des indicateurs de performance.",
+    "competences_obligatoires": [
+      "SQL",
+      "Excel",
+      "Power BI"
+    ],
+    "competences_souhaitees": [
+      "Python"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF005",
+    "titre": "Développeur Frontend React",
+    "entreprise": "PixelSouk (fictive)",
+    "ville": "Marrakech",
+    "description": "Développement d'interfaces web réactives et intégration d'API.",
+    "competences_obligatoires": [
+      "JavaScript",
+      "React",
+      "HTML/CSS"
+    ],
+    "competences_souhaitees": [
+      "Git",
+      "API REST"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF006",
+    "titre": "Développeur Java",
+    "entreprise": "FinSoft (fictive)",
+    "ville": "Casablanca",
+    "description": "Développement et maintenance d'applications bancaires en Java.",
+    "competences_obligatoires": [
+      "Java",
+      "SQL",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Linux",
+      "Docker"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF007",
+    "titre": "Ingénieur DevOps junior",
+    "entreprise": "CloudRif (fictive)",
+    "ville": "Tétouan",
+    "description": "Automatisation des déploiements et administration de serveurs Linux.",
+    "competences_obligatoires": [
+      "Linux",
+      "Docker",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Python"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF008",
+    "titre": "Stagiaire IA générative",
+    "entreprise": "PromptLab (fictive)",
+    "ville": "Rabat",
+    "description": "Prototypage d'applications avec des modèles de langage et ingénierie de prompts.",
+    "competences_obligatoires": [
+      "Python",
+      "NLP"
+    ],
+    "competences_souhaitees": [
+      "API REST",
+      "Git"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "type": "stage",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF009",
+    "titre": "Data Engineer junior",
+    "entreprise": "DataNova (fictive)",
+    "ville": "Casablanca",
+    "description": "Construction de pipelines de données et alimentation d'un entrepôt.",
+    "competences_obligatoires": [
+      "Python",
+      "SQL",
+      "ETL"
+    ],
+    "competences_souhaitees": [
+      "Big Data",
+      "Docker",
+      "AWS"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF010",
+    "titre": "Ingénieur Big Data",
+    "entreprise": "TelcoData (fictive)",
+    "ville": "Rabat",
+    "description": "Traitement de grands volumes de données avec Spark.",
+    "competences_obligatoires": [
+      "Big Data",
+      "Python",
+      "SQL"
+    ],
+    "competences_souhaitees": [
+      "Linux",
+      "AWS"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF011",
+    "titre": "Ingénieur Machine Learning",
+    "entreprise": "AIMaroc (fictive)",
+    "ville": "Casablanca",
+    "description": "Mise en production et suivi de modèles de machine learning.",
+    "competences_obligatoires": [
+      "Python",
+      "Machine Learning",
+      "MLOps",
+      "Docker"
+    ],
+    "competences_souhaitees": [
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF012",
+    "titre": "Ingénieur Computer Vision",
+    "entreprise": "VisionLab (fictive)",
+    "ville": "Tanger",
+    "description": "Détection d'objets sur des images industrielles.",
+    "competences_obligatoires": [
+      "Python",
+      "Computer Vision",
+      "Deep Learning"
+    ],
+    "competences_souhaitees": [
+      "C++",
+      "Docker"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF013",
+    "titre": "Développeur d'applications LLM",
+    "entreprise": "PromptLab (fictive)",
+    "ville": "Rabat",
+    "description": "Création d'assistants fondés sur des documents avec des modèles de langage.",
+    "competences_obligatoires": [
+      "Python",
+      "LLM",
+      "API REST"
+    ],
+    "competences_souhaitees": [
+      "NLP",
+      "Docker"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF014",
+    "titre": "Business Intelligence Analyst",
+    "entreprise": "Insight Maroc (fictive)",
+    "ville": "Casablanca",
+    "description": "Modélisation décisionnelle et rapports pour la direction.",
+    "competences_obligatoires": [
+      "SQL",
+      "Power BI",
+      "ETL"
+    ],
+    "competences_souhaitees": [
+      "Tableau",
+      "Statistiques"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF015",
+    "titre": "Statisticien junior",
+    "entreprise": "SondageSud (fictive)",
+    "ville": "Agadir",
+    "description": "Analyse d'enquêtes et présentation graphique des résultats.",
+    "competences_obligatoires": [
+      "Statistiques",
+      "Data Analysis",
+      "Excel"
+    ],
+    "competences_souhaitees": [
+      "Python",
+      "Data Visualization"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF016",
+    "titre": "Stagiaire Data Analyst",
+    "entreprise": "RetailData (fictive)",
+    "ville": "Fès",
+    "description": "Nettoyage de données de ventes et création de graphiques.",
+    "competences_obligatoires": [
+      "Excel",
+      "Data Analysis"
+    ],
+    "competences_souhaitees": [
+      "SQL",
+      "Python",
+      "Data Visualization"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "type": "stage",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF017",
+    "titre": "Développeur Full Stack JavaScript",
+    "entreprise": "WebAtlas (fictive)",
+    "ville": "Rabat",
+    "description": "Développement complet d'applications web avec Node.js et React.",
+    "competences_obligatoires": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "competences_souhaitees": [
+      "Git",
+      "Docker"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF018",
+    "titre": "Développeur Angular",
+    "entreprise": "FinSoft (fictive)",
+    "ville": "Casablanca",
+    "description": "Interfaces d'un portail de services financiers.",
+    "competences_obligatoires": [
+      "JavaScript",
+      "Angular",
+      "HTML/CSS"
+    ],
+    "competences_souhaitees": [
+      "API REST",
+      "Git"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF019",
+    "titre": "Développeur Vue.js",
+    "entreprise": "PixelSouk (fictive)",
+    "ville": "Marrakech",
+    "description": "Évolution d'une boutique en ligne.",
+    "competences_obligatoires": [
+      "JavaScript",
+      "Vue.js",
+      "HTML/CSS"
+    ],
+    "competences_souhaitees": [
+      "Node.js",
+      "Figma"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF020",
+    "titre": "Développeur PHP",
+    "entreprise": "AgenceNet (fictive)",
+    "ville": "Oujda",
+    "description": "Création de sites et d'applications de gestion avec Laravel.",
+    "competences_obligatoires": [
+      "PHP",
+      "SQL",
+      "HTML/CSS"
+    ],
+    "competences_souhaitees": [
+      "JavaScript",
+      "Git"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF021",
+    "titre": "Développeur .NET",
+    "entreprise": "ERPConseil (fictive)",
+    "ville": "Casablanca",
+    "description": "Développement de modules de gestion en C#.",
+    "competences_obligatoires": [
+      "C#",
+      "SQL",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Azure",
+      "API REST"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF022",
+    "titre": "Développeur C++ embarqué",
+    "entreprise": "AutoTech (fictive)",
+    "ville": "Kénitra",
+    "description": "Logiciel embarqué pour des équipements automobiles.",
+    "competences_obligatoires": [
+      "C++",
+      "Linux",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Python",
+      "Tests logiciels"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF023",
+    "titre": "Développeur mobile Flutter",
+    "entreprise": "AppSahel (fictive)",
+    "ville": "Agadir",
+    "description": "Applications Android et iOS avec une base de code commune.",
+    "competences_obligatoires": [
+      "Flutter",
+      "API REST",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Figma",
+      "Android"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF024",
+    "titre": "Développeur Android",
+    "entreprise": "MobiSoft (fictive)",
+    "ville": "Fès",
+    "description": "Développement d'applications Android en Kotlin.",
+    "competences_obligatoires": [
+      "Android",
+      "API REST",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Java",
+      "Tests logiciels"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF025",
+    "titre": "Ingénieur Cloud",
+    "entreprise": "CloudRif (fictive)",
+    "ville": "Rabat",
+    "description": "Déploiement et exploitation de services dans le cloud.",
+    "competences_obligatoires": [
+      "AWS",
+      "Linux",
+      "Docker"
+    ],
+    "competences_souhaitees": [
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF026",
+    "titre": "Administrateur systèmes et réseaux",
+    "entreprise": "NetPlus (fictive)",
+    "ville": "Meknès",
+    "description": "Administration des serveurs et du réseau interne.",
+    "competences_obligatoires": [
+      "Linux",
+      "Réseaux"
+    ],
+    "competences_souhaitees": [
+      "Cybersécurité",
+      "Azure"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 2,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF027",
+    "titre": "Analyste cybersécurité junior",
+    "entreprise": "SecuriMa (fictive)",
+    "ville": "Rabat",
+    "description": "Surveillance des alertes et recherche de vulnérabilités.",
+    "competences_obligatoires": [
+      "Cybersécurité",
+      "Réseaux",
+      "Linux"
+    ],
+    "competences_souhaitees": [
+      "Python"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF028",
+    "titre": "Testeur QA",
+    "entreprise": "QualiSoft (fictive)",
+    "ville": "Tétouan",
+    "description": "Rédaction et automatisation des tests d'applications web.",
+    "competences_obligatoires": [
+      "Tests logiciels",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Python",
+      "Scrum",
+      "CI/CD"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF029",
+    "titre": "Designer UI/UX",
+    "entreprise": "PixelSouk (fictive)",
+    "ville": "Casablanca",
+    "description": "Maquettes et tests utilisateurs pour des produits numériques.",
+    "competences_obligatoires": [
+      "Figma",
+      "UI/UX"
+    ],
+    "competences_souhaitees": [
+      "HTML/CSS",
+      "Scrum"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF030",
+    "titre": "Chef de projet informatique junior",
+    "entreprise": "ERPConseil (fictive)",
+    "ville": "Rabat",
+    "description": "Planification des sprints et suivi des livraisons.",
+    "competences_obligatoires": [
+      "Scrum",
+      "Excel"
+    ],
+    "competences_souhaitees": [
+      "SQL",
+      "Git"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5,
+    "type": "emploi",
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF031",
+    "type": "stage",
+    "titre": "Stage Data Science",
+    "entreprise": "DataNova (fictive)",
+    "ville": "Rabat",
+    "description": "Étude d'un jeu de données et premiers modèles de prédiction.",
+    "competences_obligatoires": [
+      "Python",
+      "Data Analysis"
+    ],
+    "competences_souhaitees": [
+      "Machine Learning",
+      "SQL"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF032",
+    "type": "stage",
+    "titre": "Stage NLP",
+    "entreprise": "LinguaTech (fictive)",
+    "ville": "Casablanca",
+    "description": "Classification de messages clients en français.",
+    "competences_obligatoires": [
+      "Python",
+      "NLP"
+    ],
+    "competences_souhaitees": [
+      "Deep Learning",
+      "Git"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF033",
+    "type": "stage",
+    "titre": "Stage Machine Learning",
+    "entreprise": "AIMaroc (fictive)",
+    "ville": "Rabat",
+    "description": "Entraînement et évaluation de modèles.",
+    "competences_obligatoires": [
+      "Python",
+      "Machine Learning"
+    ],
+    "competences_souhaitees": [
+      "Statistiques",
+      "MLOps"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF034",
+    "type": "stage",
+    "titre": "Stage Computer Vision",
+    "entreprise": "VisionLab (fictive)",
+    "ville": "Tanger",
+    "description": "Reconnaissance de défauts sur des images.",
+    "competences_obligatoires": [
+      "Python",
+      "Computer Vision"
+    ],
+    "competences_souhaitees": [
+      "Deep Learning"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF035",
+    "type": "stage",
+    "titre": "Stage Data Engineering",
+    "entreprise": "TelcoData (fictive)",
+    "ville": "Rabat",
+    "description": "Automatisation de flux de données.",
+    "competences_obligatoires": [
+      "Python",
+      "SQL"
+    ],
+    "competences_souhaitees": [
+      "ETL",
+      "Docker"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF036",
+    "type": "stage",
+    "titre": "Stage Business Intelligence",
+    "entreprise": "Insight Maroc (fictive)",
+    "ville": "Casablanca",
+    "description": "Construction de rapports commerciaux.",
+    "competences_obligatoires": [
+      "SQL",
+      "Power BI"
+    ],
+    "competences_souhaitees": [
+      "Excel",
+      "ETL"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF037",
+    "type": "stage",
+    "titre": "Stage Développement Web",
+    "entreprise": "WebAtlas (fictive)",
+    "ville": "Fès",
+    "description": "Participation à un site de réservation.",
+    "competences_obligatoires": [
+      "HTML/CSS",
+      "JavaScript"
+    ],
+    "competences_souhaitees": [
+      "React",
+      "Git"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF038",
+    "type": "stage",
+    "titre": "Stage Backend Django",
+    "entreprise": "AgenceNet (fictive)",
+    "ville": "Oujda",
+    "description": "Développement d'une application de gestion.",
+    "competences_obligatoires": [
+      "Python",
+      "Django"
+    ],
+    "competences_souhaitees": [
+      "SQL",
+      "API REST"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF039",
+    "type": "stage",
+    "titre": "Stage Java",
+    "entreprise": "FinSoft (fictive)",
+    "ville": "Casablanca",
+    "description": "Ajout de fonctions à un outil interne.",
+    "competences_obligatoires": [
+      "Java",
+      "SQL"
+    ],
+    "competences_souhaitees": [
+      "Git",
+      "UML"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF040",
+    "type": "stage",
+    "titre": "Stage Développement Mobile",
+    "entreprise": "AppSahel (fictive)",
+    "ville": "Agadir",
+    "description": "Création d'écrans d'une application mobile.",
+    "competences_obligatoires": [
+      "Flutter"
+    ],
+    "competences_souhaitees": [
+      "Git",
+      "Figma"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF041",
+    "type": "stage",
+    "titre": "Stage DevOps",
+    "entreprise": "CloudRif (fictive)",
+    "ville": "Tétouan",
+    "description": "Mise en place d'un pipeline de déploiement.",
+    "competences_obligatoires": [
+      "Linux",
+      "Git"
+    ],
+    "competences_souhaitees": [
+      "Docker",
+      "CI/CD"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF042",
+    "type": "stage",
+    "titre": "Stage Cybersécurité",
+    "entreprise": "SecuriMa (fictive)",
+    "ville": "Rabat",
+    "description": "Audit de base et rédaction de recommandations.",
+    "competences_obligatoires": [
+      "Réseaux",
+      "Linux"
+    ],
+    "competences_souhaitees": [
+      "Cybersécurité",
+      "Python"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF043",
+    "type": "stage",
+    "titre": "Stage Test logiciel",
+    "entreprise": "QualiSoft (fictive)",
+    "ville": "Kénitra",
+    "description": "Écriture de scénarios de test.",
+    "competences_obligatoires": [
+      "Tests logiciels"
+    ],
+    "competences_souhaitees": [
+      "Scrum",
+      "Git"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF044",
+    "type": "stage",
+    "titre": "Stage UI/UX",
+    "entreprise": "PixelSouk (fictive)",
+    "ville": "Marrakech",
+    "description": "Maquettes d'un espace client.",
+    "competences_obligatoires": [
+      "Figma"
+    ],
+    "competences_souhaitees": [
+      "UI/UX",
+      "HTML/CSS"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF045",
+    "type": "stage",
+    "titre": "Stage Marketing digital",
+    "entreprise": "AgenceNet (fictive)",
+    "ville": "Meknès",
+    "description": "Amélioration de la visibilité de sites web.",
+    "competences_obligatoires": [
+      "SEO"
+    ],
+    "competences_souhaitees": [
+      "Excel",
+      "HTML/CSS"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF046",
+    "type": "emploi",
+    "titre": "Développeur Django",
+    "entreprise": "WebAtlas (fictive)",
+    "ville": "Rabat",
+    "description": "Évolution d'une plateforme de formation.",
+    "competences_obligatoires": [
+      "Python",
+      "Django",
+      "SQL"
+    ],
+    "competences_souhaitees": [
+      "Docker",
+      "Git"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF047",
+    "type": "emploi",
+    "titre": "Ingénieur Data Cloud",
+    "entreprise": "TelcoData (fictive)",
+    "ville": "Casablanca",
+    "description": "Traitement de données sur Google Cloud.",
+    "competences_obligatoires": [
+      "GCP",
+      "Python",
+      "SQL"
+    ],
+    "competences_souhaitees": [
+      "ETL",
+      "Big Data"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 5,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF048",
+    "type": "emploi",
+    "titre": "Consultant automatisation",
+    "entreprise": "ERPConseil (fictive)",
+    "ville": "Tanger",
+    "description": "Automatisation de processus métier.",
+    "competences_obligatoires": [
+      "Power Automate",
+      "Excel"
+    ],
+    "competences_souhaitees": [
+      "Power BI",
+      "UML"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3,
+    "domaine": "Informatique et data"
+  },
+  {
+    "id": "OFF049",
+    "type": "emploi",
+    "domaine": "Finance",
+    "titre": "Comptable",
+    "entreprise": "Entreprise fictive",
+    "ville": "Casablanca",
+    "description": "Tenue de la comptabilité et déclarations.",
+    "competences_obligatoires": [
+      "Comptabilité",
+      "Fiscalité"
+    ],
+    "competences_souhaitees": [
+      "SAP",
+      "Excel"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF050",
+    "type": "emploi",
+    "domaine": "Finance",
+    "titre": "Contrôleur de gestion junior",
+    "entreprise": "Entreprise fictive",
+    "ville": "Rabat",
+    "description": "Suivi des budgets et des écarts.",
+    "competences_obligatoires": [
+      "Analyse financière",
+      "Excel"
+    ],
+    "competences_souhaitees": [
+      "SAP",
+      "Power BI"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5
+  },
+  {
+    "id": "OFF051",
+    "type": "stage",
+    "domaine": "Finance",
+    "titre": "Stage en comptabilité",
+    "entreprise": "Entreprise fictive",
+    "ville": "Fès",
+    "description": "Saisie et rapprochements comptables.",
+    "competences_obligatoires": [
+      "Comptabilité"
+    ],
+    "competences_souhaitees": [
+      "Excel",
+      "Fiscalité"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF052",
+    "type": "emploi",
+    "domaine": "Marketing et communication",
+    "titre": "Chargé de marketing digital",
+    "entreprise": "Entreprise fictive",
+    "ville": "Casablanca",
+    "description": "Gestion des campagnes en ligne.",
+    "competences_obligatoires": [
+      "Marketing digital",
+      "Réseaux sociaux"
+    ],
+    "competences_souhaitees": [
+      "SEO",
+      "Anglais"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF053",
+    "type": "stage",
+    "domaine": "Marketing et communication",
+    "titre": "Stage community manager",
+    "entreprise": "Entreprise fictive",
+    "ville": "Marrakech",
+    "description": "Animation des pages d'une marque.",
+    "competences_obligatoires": [
+      "Réseaux sociaux"
+    ],
+    "competences_souhaitees": [
+      "Communication",
+      "Marketing digital"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF054",
+    "type": "emploi",
+    "domaine": "Marketing et communication",
+    "titre": "Chargé de communication",
+    "entreprise": "Entreprise fictive",
+    "ville": "Rabat",
+    "description": "Communication interne et événements.",
+    "competences_obligatoires": [
+      "Communication",
+      "Anglais"
+    ],
+    "competences_souhaitees": [
+      "Réseaux sociaux"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF055",
+    "type": "emploi",
+    "domaine": "Commerce",
+    "titre": "Commercial terrain",
+    "entreprise": "Entreprise fictive",
+    "ville": "Agadir",
+    "description": "Prospection et suivi d'un portefeuille.",
+    "competences_obligatoires": [
+      "Vente",
+      "Relation client"
+    ],
+    "competences_souhaitees": [
+      "Anglais"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF056",
+    "type": "emploi",
+    "domaine": "Commerce",
+    "titre": "Conseiller client",
+    "entreprise": "Entreprise fictive",
+    "ville": "Tanger",
+    "description": "Accompagnement des clients par téléphone.",
+    "competences_obligatoires": [
+      "Relation client",
+      "Communication"
+    ],
+    "competences_souhaitees": [
+      "Anglais"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF057",
+    "type": "stage",
+    "domaine": "Commerce",
+    "titre": "Stage commercial",
+    "entreprise": "Entreprise fictive",
+    "ville": "Meknès",
+    "description": "Appui à l'équipe de vente.",
+    "competences_obligatoires": [
+      "Vente"
+    ],
+    "competences_souhaitees": [
+      "Excel",
+      "Communication"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF058",
+    "type": "emploi",
+    "domaine": "Ressources humaines",
+    "titre": "Chargé de recrutement",
+    "entreprise": "Entreprise fictive",
+    "ville": "Casablanca",
+    "description": "Sélection et intégration des candidats.",
+    "competences_obligatoires": [
+      "Recrutement",
+      "Communication"
+    ],
+    "competences_souhaitees": [
+      "Droit des affaires"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5
+  },
+  {
+    "id": "OFF059",
+    "type": "emploi",
+    "domaine": "Ressources humaines",
+    "titre": "Gestionnaire de paie",
+    "entreprise": "Entreprise fictive",
+    "ville": "Kénitra",
+    "description": "Préparation des salaires et déclarations.",
+    "competences_obligatoires": [
+      "Paie",
+      "Excel"
+    ],
+    "competences_souhaitees": [
+      "SAP",
+      "Droit des affaires"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF060",
+    "type": "stage",
+    "domaine": "Ressources humaines",
+    "titre": "Stage ressources humaines",
+    "entreprise": "Entreprise fictive",
+    "ville": "Rabat",
+    "description": "Tri des candidatures et suivi des dossiers.",
+    "competences_obligatoires": [
+      "Recrutement"
+    ],
+    "competences_souhaitees": [
+      "Excel",
+      "Paie"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF061",
+    "type": "emploi",
+    "domaine": "Logistique",
+    "titre": "Responsable de stock",
+    "entreprise": "Entreprise fictive",
+    "ville": "Tanger",
+    "description": "Organisation de l'entrepôt et des livraisons.",
+    "competences_obligatoires": [
+      "Logistique",
+      "Excel"
+    ],
+    "competences_souhaitees": [
+      "SAP",
+      "Anglais"
+    ],
+    "experience_min_annees": 2,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF062",
+    "type": "stage",
+    "domaine": "Logistique",
+    "titre": "Stage en logistique",
+    "entreprise": "Entreprise fictive",
+    "ville": "Casablanca",
+    "description": "Suivi des expéditions.",
+    "competences_obligatoires": [
+      "Logistique"
+    ],
+    "competences_souhaitees": [
+      "Excel"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF063",
+    "type": "emploi",
+    "domaine": "Industrie et BTP",
+    "titre": "Conducteur de travaux",
+    "entreprise": "Entreprise fictive",
+    "ville": "Marrakech",
+    "description": "Suivi des chantiers et des équipes.",
+    "competences_obligatoires": [
+      "Génie civil",
+      "AutoCAD"
+    ],
+    "competences_souhaitees": [
+      "Qualité"
+    ],
+    "experience_min_annees": 3,
+    "niveau_formation": 5
+  },
+  {
+    "id": "OFF064",
+    "type": "emploi",
+    "domaine": "Industrie et BTP",
+    "titre": "Technicien de maintenance",
+    "entreprise": "Entreprise fictive",
+    "ville": "Kénitra",
+    "description": "Entretien des équipements de production.",
+    "competences_obligatoires": [
+      "Maintenance",
+      "Électricité industrielle"
+    ],
+    "competences_souhaitees": [
+      "Anglais"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF065",
+    "type": "emploi",
+    "domaine": "Industrie et BTP",
+    "titre": "Responsable qualité junior",
+    "entreprise": "Entreprise fictive",
+    "ville": "Tanger",
+    "description": "Contrôles et amélioration des procédures.",
+    "competences_obligatoires": [
+      "Qualité"
+    ],
+    "competences_souhaitees": [
+      "Anglais",
+      "Excel"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5
+  },
+  {
+    "id": "OFF066",
+    "type": "stage",
+    "domaine": "Industrie et BTP",
+    "titre": "Stage dessinateur",
+    "entreprise": "Entreprise fictive",
+    "ville": "Oujda",
+    "description": "Réalisation de plans techniques.",
+    "competences_obligatoires": [
+      "AutoCAD"
+    ],
+    "competences_souhaitees": [
+      "Génie civil"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF067",
+    "type": "emploi",
+    "domaine": "Santé",
+    "titre": "Infirmier polyvalent",
+    "entreprise": "Entreprise fictive",
+    "ville": "Rabat",
+    "description": "Soins et suivi des patients.",
+    "competences_obligatoires": [
+      "Soins infirmiers"
+    ],
+    "competences_souhaitees": [
+      "Communication",
+      "Anglais"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF068",
+    "type": "stage",
+    "domaine": "Santé",
+    "titre": "Stage infirmier",
+    "entreprise": "Entreprise fictive",
+    "ville": "Fès",
+    "description": "Participation aux soins sous supervision.",
+    "competences_obligatoires": [
+      "Soins infirmiers"
+    ],
+    "competences_souhaitees": [
+      "Communication"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF069",
+    "type": "emploi",
+    "domaine": "Éducation",
+    "titre": "Professeur d'anglais",
+    "entreprise": "Entreprise fictive",
+    "ville": "Agadir",
+    "description": "Cours pour adolescents et adultes.",
+    "competences_obligatoires": [
+      "Anglais",
+      "Pédagogie"
+    ],
+    "competences_souhaitees": [
+      "Communication"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 3
+  },
+  {
+    "id": "OFF070",
+    "type": "emploi",
+    "domaine": "Tourisme",
+    "titre": "Réceptionniste d'hôtel",
+    "entreprise": "Entreprise fictive",
+    "ville": "Marrakech",
+    "description": "Accueil et gestion des réservations.",
+    "competences_obligatoires": [
+      "Hôtellerie",
+      "Anglais"
+    ],
+    "competences_souhaitees": [
+      "Relation client"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF071",
+    "type": "stage",
+    "domaine": "Tourisme",
+    "titre": "Stage en hôtellerie",
+    "entreprise": "Entreprise fictive",
+    "ville": "Essaouira",
+    "description": "Appui à la réception.",
+    "competences_obligatoires": [
+      "Hôtellerie"
+    ],
+    "competences_souhaitees": [
+      "Anglais",
+      "Relation client"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 2
+  },
+  {
+    "id": "OFF072",
+    "type": "emploi",
+    "domaine": "Droit",
+    "titre": "Juriste d'entreprise junior",
+    "entreprise": "Entreprise fictive",
+    "ville": "Casablanca",
+    "description": "Rédaction et vérification de contrats.",
+    "competences_obligatoires": [
+      "Droit des affaires"
+    ],
+    "competences_souhaitees": [
+      "Anglais",
+      "Communication"
+    ],
+    "experience_min_annees": 1,
+    "niveau_formation": 5
+  },
+  {
+    "id": "OFF073",
+    "type": "stage",
+    "domaine": "Droit",
+    "titre": "Stage juridique",
+    "entreprise": "Entreprise fictive",
+    "ville": "Rabat",
+    "description": "Recherches et préparation de dossiers.",
+    "competences_obligatoires": [
+      "Droit des affaires"
+    ],
+    "competences_souhaitees": [
+      "Communication"
+    ],
+    "experience_min_annees": 0,
+    "niveau_formation": 3
+  }
+]
