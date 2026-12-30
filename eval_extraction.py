@@ -8,7 +8,6 @@ tests = [
     }),
     ("tests_cv/cv2_web.pdf", {
         "JavaScript", "HTML/CSS", "SQL", "React", "Node.js", "API REST", "Git", "Anglais"
-        # Ajoutez "UI/UX" ici uniquement si le terme UI/UX apparaît vraiment dans le PDF
     }),
     ("tests_cv/cv3_bi.pdf", {
         "Excel", "SQL", "Power BI", "Data Analysis", "Anglais"
