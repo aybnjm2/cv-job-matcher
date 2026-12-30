@@ -1,7 +1,6 @@
 from pathlib import Path
 from nlp.extraction import lire_cv, anonymiser, extraire_competences
 
-# 1. Renseignez ici les chemins de vos CV et la vérité terrain correspondante
 tests = [
     ("tests_cv/cv1_data.pdf", {
         "Python", "SQL", "Java", "Machine Learning", "Deep Learning",
